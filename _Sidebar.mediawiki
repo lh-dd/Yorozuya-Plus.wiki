@@ -12,4 +12,7 @@
 ## [[Addons: BonusStart|Bonus for new player]]
 ## [[Addons: DefFormula|Formula for calculating protection]]
 ## [[Addons: AccFormula|Formula for calculating accuracy]]
-# [[NewAddon|How to create new addon]]
+## [[Addons: Autoloot|Autoloot items]]
+## [[Addons: Datefix|2022 datefix]]
+## [[Addons: ProtocolVer|Adjustment of dwProtocolVer]]
+# [[Build|How to build]]

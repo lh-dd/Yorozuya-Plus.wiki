@@ -1,2 +1,1 @@
-=Yorozuya Documentation=
-TODO
+#REDIRECT [[Addons: Autoloot]]
