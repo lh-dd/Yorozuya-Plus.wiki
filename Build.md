@@ -6,6 +6,6 @@
 > C++ MFC for v141 build tools (x86 & x64) (for P7Lib)<br>
 > Do not retarget sdk. (click ignore all)<br>
 
-To prevent people loading old/random/incompatible dlls that could cause zone instability; there is a signature check<br>
+To prevent people loading old/random/incompatible dlls that could cause zone instability; there is a signature check.<br>
 You can set the value in ModuleInterface.h > ADDON_SIGNATURE
 
