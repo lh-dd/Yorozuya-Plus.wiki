@@ -1,1 +1,21 @@
-#REDIRECT [[Addons: Autoloot]]
+== Addons ==
+
+* [[Addons: StoneHP|Adjustment of stone HP display settings]]
+* [[Addons: ExchangeLoot|Auto-exchange loot for currency]]
+* [[Addons: NameLoot|Replace name loot]]
+* [[Addons: DropRangeLoot|Adjustment radius of drop loot]]
+* [[Addons: EnchantChances|Adjustment enchant chances for item]]
+* [[Addons: Advert|Settings periodic ads]]
+* [[Addons: ChatLog|Settings logging chat]]
+* [[Addons: MauEx|Settings alter exp in MAU]]
+* [[Addons: PvpPotion|New effect for potion]]
+* [[Addons: BonusStart|Bonus for new player]]
+* [[Addons: DefFormula|Formula for calculating protection]]
+* [[Addons: AccFormula|Formula for calculating accuracy]]
+* [[Addons: Autoloot|Autoloot items]]
+* [[Addons: Datefix|2022 datefix]]
+* [[Addons: ProtocolVer|Adjustment of dwProtocolVer]]
+
+== Building ==
+
+* [[Build|How to build]]
