@@ -1,0 +1,11 @@
+Settings are on the path:<br>
+**\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
+Name module in configuration:<br>
+**fix.animus**<br>
+Description:<br>
+Prevents animus above level 50 from outleveling summoner.<br>
+
+| Attribute | Type value | Description |
+| - | - | - |
+| activated | boolean | Activate module |
+| max_level_diff | integer | max level difference between summoner and animus |
