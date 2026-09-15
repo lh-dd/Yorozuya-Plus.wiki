@@ -1,7 +1,7 @@
 Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 Name module in configuration:<br>
-**addon.radius_drop_loot**<br>
+**module.radius_drop_loot**<br>
 Description:<br>
 Adjusting drop range for falling loot from the mobs<br>
 

@@ -1,7 +1,7 @@
 Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 Name module in configuration:<br>
-**addon.protocol_ver**<br>
+**module.protocol_ver**<br>
 Description:<br>
 Modify the default client-server dwProtocolVer<br>
 Note:<br>

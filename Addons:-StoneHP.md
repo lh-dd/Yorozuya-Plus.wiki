@@ -1,7 +1,7 @@
 Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 Name module in configuration:<br>
-**addon.stone_hp**<br>
+**module.stone_hp**<br>
 Description:<br>
 Enabled viewing HP Stone for all players<br>
 Note:<br>

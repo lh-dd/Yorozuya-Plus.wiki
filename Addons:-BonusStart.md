@@ -1,7 +1,7 @@
 Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 Name module in configuration:<br>
-**addon.bonus_start**<br>
+**module.bonus_start**<br>
 Description:<br>
 Regulates the starting level, as well as the initial number of dalants and gold<br>
 

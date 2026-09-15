@@ -1,7 +1,7 @@
 Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 Name module in configuration:<br>
-**addon.datefix**<br>
+**module.datefix**<br>
 Description:<br>
 Enable 2022 datefix<br>
 Note:<br>

@@ -1,7 +1,7 @@
 Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 Name module in configuration:<br>
-**addon.mau_exp**<br>
+**module.mau_exp**<br>
 Description:<br>
 Enables reception of experience in MAU<br>
 

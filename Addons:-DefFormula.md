@@ -1,7 +1,7 @@
 Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 Name module in configuration:<br>
-**addon.defence_formula**<br>
+**module.defence_formula**<br>
 Description:<br>
 Introduces a new formula for calculating the protection, taking into account the enchant.<br>
 Also allows you to adjust the coefficients for the elements<br>

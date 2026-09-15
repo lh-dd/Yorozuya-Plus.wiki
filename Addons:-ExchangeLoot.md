@@ -1,7 +1,7 @@
 Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 Name module in configuration:<br>
-**addon.loot_exchange**<br>
+**module.loot_exchange**<br>
 Description:<br>
 Autoexchange loot for currency<br>
 Remark for settings:<br>

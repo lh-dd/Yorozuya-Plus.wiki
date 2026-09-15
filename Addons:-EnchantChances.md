@@ -2,7 +2,7 @@ Settings are on the path:<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\global.json**<br>
 **\<Folder with ZoneServerUD_x64.exe\>\YorozuyaGS\enchant.json** - is created automatically the first time you start up<br>
 Name module in configuration:<br>
-**addon.enchant_chance**<br>
+**module.enchant_chance**<br>
 Description:<br>
 Regulation chance to enchant items<br>
 
