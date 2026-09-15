@@ -6,7 +6,7 @@ Description:<br>
 Modify the default client-server dwProtocolVer<br>
 Note:<br>
 For the module to work it is also necessary to patch the client.<br>
-List offset and value [placed here](https://github.com/lh-dd/Yorozuya/blob/master/patch%20list%20for%20client.txt)<br>
+List offset and value in "patch list for client.txt"<br>
 
 | Attribute | Type value | Description |
 | - | - | - |

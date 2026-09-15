@@ -6,7 +6,7 @@ Description:<br>
 Enabled viewing HP Stone for all players<br>
 Note:<br>
 For the module to work it is also necessary to patch the client.<br>
-List offset and value [placed here](https://github.com/goodwinxp/Yorozuya/blob/master/patch%20list%20for%20client.txt)<br>
+List offset and value in "patch list for client.txt"<br>
 
 | Attribute | Type value | Description |
 | - | - | - |

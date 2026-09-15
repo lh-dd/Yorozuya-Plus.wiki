@@ -15,4 +15,5 @@
 ## [[Addons: Autoloot|Autoloot items]]
 ## [[Addons: Datefix|2022 datefix]]
 ## [[Addons: ProtocolVer|Adjustment of dwProtocolVer]]
+## [[Addons: BuffCommand|Chat command for buffs]]
 # [[Build|How to build]]

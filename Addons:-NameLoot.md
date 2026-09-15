@@ -3,10 +3,10 @@ Settings are on the path:<br>
 Name module in configuration:<br>
 **addon.replace_loot_name**<br>
 Description:<br>
-Performs a substitution of the loot name on specified item<br>
+Disguises all drops as a specific item, it will only be revealed when looted. (prevents macros/cheats targeting specific items from pitbosses ect)<br>
 
 | Attribute | Type value | Description |
 | - | - | - |
 | activated | boolean | Activate module |
-| only_pitboss | boolean | Enable mode in which substitution of loot is made only if it fell from the pitboss |
-| replace_item| string | GM code item предмета on which the loot is substituted. i.e.: iyyyy24 |
+| only_pitboss | boolean | Only hide pitboss loot |
+| replace_item| string | Item code to disguise loot as; i.e.: iyyyy24 |
