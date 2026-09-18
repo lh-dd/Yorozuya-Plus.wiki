@@ -20,4 +20,3 @@
 ## [[Module: ProtocolVer|module.protocol_ver]]
 ## [[Module: BuffCommand|module.buffcommand]]
 # [[Build|How to build]]
-# [[General-Config|General Config]]
