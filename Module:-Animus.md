@@ -3,6 +3,7 @@ Settings are on the path:<br>
 Name module in configuration:<br>
 **fix.animus**<br>
 Description:<br>
+Prevents animus gaining exp if a levelup would put it out of summon pt range.
 Prevents animus above level 50 from outleveling summoner.<br>
 
 | Attribute | Type value | Description |
