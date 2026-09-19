@@ -23,3 +23,7 @@
 == Building ==
 
 * [[Build|How to build]]
+
+== General server config ==
+
+* [[Config|General server config]]
