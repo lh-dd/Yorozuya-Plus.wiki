@@ -27,7 +27,7 @@ DBSTR = Provider=MSOLEDBSQL;Data Source=localhost;Initial Catalog=BILLING;Truste
 \rf\account-login\RF_Bin\rfacc.ini<br>
 DBSTR = Provider=MSOLEDBSQL;Data Source=localhost;Initial Catalog=BILLING;Trusted_Connection=yes;<br>
 
-odbc.reg: [Download](https://github.com/lh-dd/RFOnline_misc/wiki/reg/sql_2022_odbc.reg)<br>
+odbc.reg: [Download](https://github.com/lh-dd/RFOnline_misc/blob/main/wiki/reg/odbc.reg)<br>
 
 **Reduce disk writes (sql 2022).**
 
@@ -39,4 +39,4 @@ SET DELAYED_DURABILITY = FORCED;<br>
 
 **Disable werfault on zone exit:**
 
-werfault_exclude.reg: [Download](https://github.com/lh-dd/RFOnline_misc/wiki/reg/werfault_exclude.reg)<br>
+werfault_exclude.reg: [Download](https://github.com/lh-dd/RFOnline_misc/blob/main/wiki/reg/werfault_exclude.reg)<br>
