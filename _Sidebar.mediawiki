@@ -19,5 +19,6 @@
 ## [[Module: Datefix|module.datefix]]
 ## [[Module: ProtocolVer|module.protocol_ver]]
 ## [[Module: BuffCommand|module.buffcommand]]
+## [[Module: BossAlert|module.boss_alert]]
 # [[Build|How to build]]
 # [[Config|General server config]]
